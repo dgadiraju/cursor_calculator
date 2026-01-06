@@ -1,0 +1,2 @@
+# Python GUI Calculator Dependencies
+# Tkinter is included with Python standard library, no external dependencies required
